@@ -1,0 +1,15 @@
+# requirements.txt
+transformers==4.53.0
+timm==1.0.19
+surya-ocr
+pymupdf
+pandas
+# Для обработки формул в будущем
+sympy
+latex2sympy2
+# Для синтеза речи
+silero-models
+torch
+torchaudio
+soundfile
+scipy
